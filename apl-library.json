@@ -1,0 +1,20 @@
+{
+  "name": "django_request_id",
+  "package": "django-request-id",
+  "version": "1.0.0",
+  "title": "مكتبة django_request_id — مكتبة request_id للغة APL للغة APL",
+  "description": "مكتبة request_id للغة APL. كلمات عربية للغة APL تلف حزمة request_id.",
+  "entry": "django_request_id_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-request-id"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_request_id"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_request_id"
+}
