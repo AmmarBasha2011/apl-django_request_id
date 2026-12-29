@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة django_request_id للغة APL
 
 مكتبة request_id للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `request_id`.
